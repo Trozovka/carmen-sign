@@ -4,7 +4,12 @@
 
 This repository is the download page: the installer is under **Releases**.
 
-**Newest version: 1.0.0** (December 2026).
+**Newest version: 1.0.1** (December 2026).
+
+New in 1.0.1:
+- Moving Pro to a new computer: the program asks for a 6-digit code that is emailed to the buyer.
+- If the computer clock is set back more than 48 hours, Pro pauses for that start and one line says what to do.
+- The first screen, How to use and the tips say which parts are Pro.
 
 By John Winsome Munar, Master Mariner. [captainmunar.com](https://captainmunar.com) · [GitHub](https://github.com/Trozovka).
 
@@ -20,7 +25,7 @@ Carmen Sign saves a picture of a handwritten signature with the typed name and t
 
 ## Download and install
 
-Windows 10 / 11: [download the newest version](https://github.com/Trozovka/carmen-sign/releases/latest) and take `CarmenSignSetup-1.0.0.exe`. Double-click to install and press Next. You can choose another drive, for example D:. No administrator rights are needed. Windows may show "Windows protected your PC" because the installer is new; press **More info**, then **Run anyway**.
+Windows 10 / 11: [download the newest version](https://github.com/Trozovka/carmen-sign/releases/latest) and take `CarmenSignSetup-1.0.1.exe`. Double-click to install and press Next. You can choose another drive, for example D:. No administrator rights are needed. Windows may show "Windows protected your PC" because the installer is new; press **More info**, then **Run anyway**.
 
 The file `SHA256.txt` next to the installer lets you check the download.
 
@@ -48,7 +53,7 @@ Pro adds:
 - PDF, when Also save PDF is on
 - one zip of the folder for sending
 
-Pro is USD 5, one payment, bought on [captainmunar.com](https://captainmunar.com/carmen-sign/). You get a licence key. In the program open Settings > Licence, paste the key and press **Unlock Pro**. One key, one computer. You can move it to a new computer yourself, up to 3 times a year. Pro works 12 months offline.
+Pro is USD 5, one payment, bought on [captainmunar.com](https://captainmunar.com/carmen-sign/). You get a licence key. In the program open Settings > Licence, paste the key and press **Unlock Pro**. One key, one computer. You can move it to a new computer yourself, up to 3 times a year, with a code emailed to the buyer. Pro works 12 months offline.
 
 This key unlocks Carmen Sign on a computer. On Android, Pro is bought in Google Play.
 
