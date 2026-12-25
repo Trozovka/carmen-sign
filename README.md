@@ -4,7 +4,10 @@
 
 This repository is the download page: the installer is under **Releases**.
 
-**Newest version: 1.0.1** (December 2026).
+**Newest version: 1.0.2** (December 2026).
+
+New in 1.0.2:
+- A very long name now goes onto more lines inside the right margin of the PDF page.
 
 New in 1.0.1:
 - Moving Pro to a new computer: the program asks for a 6-digit code that is emailed to the buyer.
@@ -25,7 +28,7 @@ Carmen Sign saves a picture of a handwritten signature with the typed name and t
 
 ## Download and install
 
-Windows 10 / 11: [download the newest version](https://github.com/Trozovka/carmen-sign/releases/latest) and take `CarmenSignSetup-1.0.1.exe`. Double-click to install and press Next. You can choose another drive, for example D:. No administrator rights are needed. Windows may show "Windows protected your PC" because the installer is new; press **More info**, then **Run anyway**.
+Windows 10 / 11: [download the newest version](https://github.com/Trozovka/carmen-sign/releases/latest) and take `CarmenSignSetup-1.0.2.exe`. Double-click to install and press Next. You can choose another drive, for example D:. No administrator rights are needed. Windows may show "Windows protected your PC" because the installer is new; press **More info**, then **Run anyway**.
 
 The file `SHA256.txt` next to the installer lets you check the download.
 
